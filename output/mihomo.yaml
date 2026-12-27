@@ -1,4 +1,4 @@
-# mihomo config generated at 2026-12-26 21:46 UTC
+# mihomo config generated at 2026-12-27 05:40 UTC
 # Source: https://www.vpngate.net/api/iphone/ (JP, ISP-ASN + hosting=false filter)
 mixed-port: 7890
 allow-lan: false
@@ -14,8 +14,8 @@ profile:
 proxies:
   - name: "🇯🇵 JP-01"
     type: openvpn
-    server: 203.76.85.171
-    port: 1475
+    server: 126.218.26.174
+    port: 1284
     proto: tcp
     udp: false
     ca: |
@@ -100,8 +100,8 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-02"
     type: openvpn
-    server: 59.136.199.164
-    port: 1355
+    server: 153.227.87.9
+    port: 1626
     proto: tcp
     udp: false
     ca: |
@@ -186,8 +186,8 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-03"
     type: openvpn
-    server: 115.179.206.241
-    port: 443
+    server: 60.125.195.98
+    port: 1615
     proto: tcp
     udp: false
     ca: |
@@ -272,8 +272,8 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-04"
     type: openvpn
-    server: 133.32.73.215
-    port: 1428
+    server: 115.162.68.204
+    port: 1599
     proto: tcp
     udp: false
     ca: |
@@ -358,10 +358,10 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-05"
     type: openvpn
-    server: 133.149.217.225
-    port: 17686
-    proto: udp
-    udp: true
+    server: 111.89.121.155
+    port: 1774
+    proto: tcp
+    udp: false
     ca: |
       -----BEGIN CERTIFICATE-----
       MIIFazCCA1OgAwIBAgIRAIIQz7DSQONZRGPgu2OCiwAwDQYJKoZIhvcNAQELBQAw
@@ -444,8 +444,8 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-06"
     type: openvpn
-    server: 123.48.138.229
-    port: 1555
+    server: 125.198.204.231
+    port: 1291
     proto: tcp
     udp: false
     ca: |
@@ -530,8 +530,8 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-07"
     type: openvpn
-    server: 180.196.163.44
-    port: 1295
+    server: 153.225.104.222
+    port: 995
     proto: tcp
     udp: false
     ca: |
@@ -616,8 +616,8 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-08"
     type: openvpn
-    server: 101.141.150.235
-    port: 1774
+    server: 60.104.204.251
+    port: 1202
     proto: tcp
     udp: false
     ca: |
@@ -702,8 +702,8 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-09"
     type: openvpn
-    server: 182.170.241.155
-    port: 1481
+    server: 119.242.143.93
+    port: 1476
     proto: tcp
     udp: false
     ca: |
@@ -788,8 +788,8 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-10"
     type: openvpn
-    server: 124.142.169.51
-    port: 1915
+    server: 220.153.201.3
+    port: 1500
     proto: tcp
     udp: false
     ca: |
@@ -874,8 +874,8 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-11"
     type: openvpn
-    server: 203.135.206.239
-    port: 1421
+    server: 104.251.157.4
+    port: 1728
     proto: tcp
     udp: false
     ca: |
@@ -960,8 +960,8 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-12"
     type: openvpn
-    server: 90.149.223.171
-    port: 1864
+    server: 111.217.28.203
+    port: 1448
     proto: tcp
     udp: false
     ca: |
@@ -1046,8 +1046,8 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-13"
     type: openvpn
-    server: 126.21.9.136
-    port: 1591
+    server: 126.54.6.143
+    port: 1263
     proto: tcp
     udp: false
     ca: |
@@ -1132,8 +1132,8 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-14"
     type: openvpn
-    server: 124.32.30.64
-    port: 1603
+    server: 126.12.164.17
+    port: 1881
     proto: tcp
     udp: false
     ca: |
@@ -1218,8 +1218,8 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-15"
     type: openvpn
-    server: 58.3.154.51
-    port: 1869
+    server: 121.109.56.5
+    port: 1298
     proto: tcp
     udp: false
     ca: |
@@ -1304,8 +1304,8 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-16"
     type: openvpn
-    server: 118.82.55.107
-    port: 1290
+    server: 221.34.8.163
+    port: 1273
     proto: tcp
     udp: false
     ca: |
@@ -1390,8 +1390,8 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-17"
     type: openvpn
-    server: 160.86.204.44
-    port: 1758
+    server: 219.211.237.23
+    port: 1896
     proto: tcp
     udp: false
     ca: |
@@ -1476,8 +1476,8 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-18"
     type: openvpn
-    server: 119.244.114.221
-    port: 1426
+    server: 14.101.10.239
+    port: 1352
     proto: tcp
     udp: false
     ca: |
@@ -1562,8 +1562,8 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-19"
     type: openvpn
-    server: 118.240.70.11
-    port: 1329
+    server: 119.175.43.134
+    port: 1258
     proto: tcp
     udp: false
     ca: |
@@ -1648,8 +1648,8 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-20"
     type: openvpn
-    server: 27.138.128.11
-    port: 1683
+    server: 218.226.73.111
+    port: 1519
     proto: tcp
     udp: false
     ca: |
@@ -1734,10 +1734,10 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-21"
     type: openvpn
-    server: 133.32.173.168
-    port: 2517
-    proto: udp
-    udp: true
+    server: 106.150.173.34
+    port: 1785
+    proto: tcp
+    udp: false
     ca: |
       -----BEGIN CERTIFICATE-----
       MIIFazCCA1OgAwIBAgIRAIIQz7DSQONZRGPgu2OCiwAwDQYJKoZIhvcNAQELBQAw
@@ -1820,8 +1820,8 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-22"
     type: openvpn
-    server: 113.154.110.135
-    port: 1990
+    server: 60.83.74.55
+    port: 1235
     proto: tcp
     udp: false
     ca: |
@@ -1906,8 +1906,8 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-23"
     type: openvpn
-    server: 36.13.32.229
-    port: 1209
+    server: 182.170.104.77
+    port: 1968
     proto: tcp
     udp: false
     ca: |
@@ -1992,10 +1992,10 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-24"
     type: openvpn
-    server: 153.194.230.218
-    port: 1781
-    proto: tcp
-    udp: false
+    server: 138.64.202.35
+    port: 39195
+    proto: udp
+    udp: true
     ca: |
       -----BEGIN CERTIFICATE-----
       MIIFazCCA1OgAwIBAgIRAIIQz7DSQONZRGPgu2OCiwAwDQYJKoZIhvcNAQELBQAw
@@ -2078,8 +2078,8 @@ proxies:
     auth: SHA1
   - name: "🇯🇵 JP-25"
     type: openvpn
-    server: 126.220.106.200
-    port: 1306
+    server: 90.149.85.59
+    port: 1360
     proto: tcp
     udp: false
     ca: |
